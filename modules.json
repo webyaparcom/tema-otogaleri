@@ -2006,7 +2006,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3743,7 +3743,7 @@
       "name": "Değer Yapışkan Yığın — kaydırdıkça üst üste binen kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3861,7 +3861,7 @@
       "name": "Değer Yapışkan Yığın — kaydırdıkça üst üste binen kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4162,7 +4162,7 @@
       "local": "body",
       "desing": {
         "img": "otogaleri-galeri-ici.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Anadolu Oto Galeri",
           "en": "Anadolu Auto Gallery",
@@ -4896,7 +4896,60 @@
           "tr": "Randevu talebi\nTarih: {date}\nZaman: {part}\nAd: {name}\nTelefon: {phone}\nE-posta: {email}\nNot: {note}",
           "en": "Booking request\nDate: {date}\nTime: {part}\nName: {name}\nPhone: {phone}\nE-mail: {email}\nNote: {note}",
           "ar": "طلب حجز\nالتاريخ: {date}\nالوقت: {part}\nالاسم: {name}\nالهاتف: {phone}\nالبريد: {email}\nملاحظة: {note}"
-        }
+        },
+        "mode": "randevu",
+        "demo": true,
+        "badge": {
+          "tr": "Ekspertiz randevusu",
+          "en": "Inspection appointment",
+          "ar": "موعد الفحص"
+        },
+        "location": {
+          "tr": "Sanayi Cd. No: 45, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "45 Sanayi Street, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع الصناعة رقم 45، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "closed": [
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin bu talebin oluşturulması amacıyla işlenmesine ilişkin aydınlatma metnini okudum, anladım.",
+            "en": "I have read and understood the privacy notice on how my personal data is processed to create this request.",
+            "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية لإنشاء هذا الطلب وفهمته."
+          },
+          "href": "kisiselveriler"
+        },
+        "services": [
+          {
+            "id": "s1",
+            "name": {
+              "tr": "Ekspertiz ve değerleme",
+              "en": "Inspection and valuation",
+              "ar": "الفحص والتقييم"
+            },
+            "duration": 45
+          },
+          {
+            "id": "s2",
+            "name": {
+              "tr": "Takas görüşmesi",
+              "en": "Trade-in meeting",
+              "ar": "لقاء المقايضة"
+            },
+            "duration": 30
+          },
+          {
+            "id": "s3",
+            "name": {
+              "tr": "Test sürüşü",
+              "en": "Test drive",
+              "ar": "تجربة القيادة"
+            },
+            "duration": 30
+          }
+        ]
       },
       "id": "nwrsg0",
       "path": "randevu-formu-3",
@@ -5845,7 +5898,7 @@
       "name": "Sayfa Katlanır — açılır «Bu bölümde» kutusu",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
