@@ -5177,9 +5177,9 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO) · Anadolu Otomotiv Ticaret Ltd. Şti. (kurgusal)",
-          "en": "Authorisation no.: sample listing (DEMO) · Anadolu Automotive Trading Ltd. (fictional)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (DEMO) · شركة الأناضول لتجارة السيارات (افتراضية)"
+          "tr": "Yetki belgesi no: örnek ilan · Anadolu Otomotiv Ticaret Ltd. Şti. (kurgusal)",
+          "en": "Authorisation no.: sample listing · Anadolu Automotive Trading Ltd. (fictional)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي · شركة الأناضول لتجارة السيارات (افتراضية)"
         },
         "perMonth": {
           "tr": "/ ay",
@@ -5197,9 +5197,9 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki araçlar kurgusaldır. Kilometre ve hasar durumu gerçek satışta ekspertiz raporuyla belgelenir; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Vehicles on this page are fictional. In a real sale mileage and damage history are documented with an inspection report; authorisation numbers are samples (DEMO).",
-          "ar": "السيارات في هذه الصفحة افتراضية. في البيع الفعلي يُوثَّق عدّاد المسافة وحالة الضرر بتقرير فحص؛ وأرقام شهادات التفويض أمثلة فقط (DEMO)."
+          "tr": "Bu sayfadaki araçlar kurgusaldır. Kilometre ve hasar durumu gerçek satışta ekspertiz raporuyla belgelenir; yetki belgesi numaraları örnektir.",
+          "en": "Vehicles on this page are fictional. In a real sale mileage and damage history are documented with an inspection report; authorisation numbers are samples.",
+          "ar": "السيارات في هذه الصفحة افتراضية. في البيع الفعلي يُوثَّق عدّاد المسافة وحالة الضرر بتقرير فحص؛ وأرقام شهادات التفويض أمثلة فقط."
         }
       },
       "data": {
@@ -5554,9 +5554,9 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO) · Anadolu Otomotiv Ticaret Ltd. Şti. (kurgusal)",
-          "en": "Authorisation no.: sample listing (DEMO) · Anadolu Automotive Trading Ltd. (fictional)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (DEMO) · شركة الأناضول لتجارة السيارات (افتراضية)"
+          "tr": "Yetki belgesi no: örnek ilan · Anadolu Otomotiv Ticaret Ltd. Şti. (kurgusal)",
+          "en": "Authorisation no.: sample listing · Anadolu Automotive Trading Ltd. (fictional)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي · شركة الأناضول لتجارة السيارات (افتراضية)"
         },
         "perMonth": {
           "tr": "/ ay",
@@ -5574,9 +5574,9 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki araçlar kurgusaldır. Kilometre ve hasar durumu gerçek satışta ekspertiz raporuyla belgelenir; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Vehicles on this page are fictional. In a real sale mileage and damage history are documented with an inspection report; authorisation numbers are samples (DEMO).",
-          "ar": "السيارات في هذه الصفحة افتراضية. في البيع الفعلي يُوثَّق عدّاد المسافة وحالة الضرر بتقرير فحص؛ وأرقام شهادات التفويض أمثلة فقط (DEMO)."
+          "tr": "Bu sayfadaki araçlar kurgusaldır. Kilometre ve hasar durumu gerçek satışta ekspertiz raporuyla belgelenir; yetki belgesi numaraları örnektir.",
+          "en": "Vehicles on this page are fictional. In a real sale mileage and damage history are documented with an inspection report; authorisation numbers are samples.",
+          "ar": "السيارات في هذه الصفحة افتراضية. في البيع الفعلي يُوثَّق عدّاد المسافة وحالة الضرر بتقرير فحص؛ وأرقام شهادات التفويض أمثلة فقط."
         }
       },
       "data": {

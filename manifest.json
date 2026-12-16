@@ -1,7 +1,7 @@
 {
   "name": "Anadolu Oto Galeri",
   "short_name": "Anadolu Oto",
-  "description": "Anadolu Oto Galeri: ikinci el araç ilanları; her ilanda yetki belgesi numarası, kilometre ve ekspertiz bilgisi. (Demo site)",
+  "description": "Anadolu Oto Galeri: ikinci el araç ilanları; her ilanda yetki belgesi numarası, kilometre ve ekspertiz bilgisi. ()",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
